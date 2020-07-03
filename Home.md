@@ -12,4 +12,4 @@ Welcome to the Readarr wiki!
 - [[Logging and Log Files]]
 
 ### Development
-- [[Contributing]]
+- [Contributing](/Readarr/Readarr/blob/develop/CONTRIBUTING.md)
