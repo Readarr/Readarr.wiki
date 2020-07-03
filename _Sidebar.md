@@ -8,6 +8,6 @@
 ### **Configuration**
 * [[Media Management]]
 * [[Profiles]]
-* [[Quality]]
 * [[Indexers]]
 * [[Download Clients]]
+* [[Logging and Log Files]]
