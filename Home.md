@@ -1,1 +1,15 @@
 Welcome to the Readarr wiki!
+
+### Getting Started
+- [[Docker]]
+- [[FAQ]]
+
+### Configuration ###
+- [[Media Management]]
+- [[Profiles]]
+- [[Indexers]]
+- [[Download Clients]]
+- [[Logging and Log Files]]
+
+### Development
+- [[Contributing]]
