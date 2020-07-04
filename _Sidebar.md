@@ -8,7 +8,7 @@
 ### **Configuration**
 * [[Media Management]]
 * [[Profiles]]
-* [[Supported Indexers]]
+* [[Indexers]]
 * [[Download Clients]]
 * [[Logging and Log Files]]
 
