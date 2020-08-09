@@ -12,5 +12,7 @@ services:
       - UMASK=002
     volumes:
       - <path-to-config>:/config
+    ports:
+      - 8787:8787
     restart: unless-stopped
 ```
