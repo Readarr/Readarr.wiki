@@ -26,6 +26,7 @@ This options are only visible when `Use Calibre Library` is selected. Read more 
 * (Calibre Host) If you are using docker, localhost points to the container, not the machine it's running on.
 * (Calibre User/Pass) Readarr only works if calibre-server is set on basic auth mode. When starting calibre-server, add `--auth-mode basic`. For more help on managing users, see [this here](https://manual.calibre-ebook.com/server.html#managing-user-accounts-from-the-command-line-only).
 * In order for calibre-server to work, you'll need to set up a remote path map (see example below).
+* Using the file renaming option with Calibre may cause problems, recommend turning this option off.
 
 
 # Remote Path Mappings
