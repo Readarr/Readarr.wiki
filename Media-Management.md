@@ -5,7 +5,7 @@ These are directories that will be scanned for books.
 | Name                 | How the folder will be named. Has no effect.                                                                                                             |
 | Path                 | The path of an existing Calibre Library. Make sure Readarr has read/write permission. If you are using [[Docker]], you should map this path to a volume in your machine. Do not keep your library inside a Docker container. |
 | Use Calibre Library  | Whether to use an existing Calibre Server to manage library.                                                                                              |
-| Monitor              | Change how to monitor the books in the folder.                                                                                                           |
+| Monitor              | Change how to [monitor](../Monitoring) the books in the folder.                                                                                                           |
 | Quality Profile      | See [Quality Profiles](Profiles#Quality) for more info.                                                                                                                  |
 | Metadata Profile     | See [Metadata Profiles](Profiles#Metadata) for more info.                                                                                                                 |
 | Default Readarr Tags | Auto-tag authors found in this folders.                                                                                                                  |
