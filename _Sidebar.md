@@ -7,6 +7,7 @@
 
 ### **Configuration**
 * [[Media Management]]
+* [[Monitoring]]
 * [[Profiles]]
 * [[Indexers]]
 * [[Download Clients]]
