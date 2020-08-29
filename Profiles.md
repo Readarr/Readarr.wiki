@@ -1,7 +1,7 @@
 Profiles are groups of settings used to filter books based on certain properties.
 
 ### Quality
-Quality profiles filter books by their extension. You can select different extensions like MOBI, EPUB or PDF to 
+Quality profiles filter books by their extension. You can select different extensions like MOBI, EPUB or PDF to download. In these profiles they can also be ordered by preference and de-selected to ignore that format. You can also allow upgrades so if a format you prefer becomes available, it will be downloaded. 
 
 ### Metadata
 Metadata profiles filter books based on their metadata (author, language, isbn, rating, series, etc).
