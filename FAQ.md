@@ -1,2 +1,2 @@
-### Q1?
-A1!
+### Where are the instructions for installing Readarr without using Docker?
+Because of the rapid pace of updates and requirements, it's highly recommended that Readarr be installed with Docker for now. When a more stable version is ready, binaries will be provided on the Releases page. 
