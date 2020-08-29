@@ -6,6 +6,7 @@ Welcome to the Readarr wiki!
 
 ### Configuration ###
 - [[Media Management]]
+- [[Monitoring]]
 - [[Profiles]]
 - [[Indexers]]
 - [[Download Clients]]
