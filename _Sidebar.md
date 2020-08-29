@@ -8,6 +8,7 @@
 ### **Configuration**
 * [[Media Management]]
 * [[Monitoring]]
+* [[Book Naming]]
 * [[Profiles]]
 * [[Indexers]]
 * [[Download Clients]]
