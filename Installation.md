@@ -3,7 +3,7 @@ version: "3.5"
 
 services:
   readarr:
-    image: hotio/readarr:unstable
+    image: hotio/readarr:nightly
     container_name: readarr
     environment:
       - PUID=1001
