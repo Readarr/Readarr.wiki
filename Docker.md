@@ -8,7 +8,7 @@ Docker Compose
     version: '3'  
       services:  
         readarr:  
-        image: hotio/readarr:unstable  
+        image: hotio/readarr:nightly
         container_name: readarr  
         restart: unless-stopped  
         ports:  
