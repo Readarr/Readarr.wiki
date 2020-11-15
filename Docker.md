@@ -18,11 +18,10 @@ Docker Compose
           - /path/to/your/books:/books  
           - /path/to/your/audiobooks:/audiobooks  
           - /download/folder:/data/downloads/Seeding/Books  
-          - /etc/localtime:/etc/localtime:ro  
         environment:  
           - PUID=1000  
           - PGID=1000  
-          - TZ=America/New_York(Or your time zone)  
+          - TZ=America/New_York (Or your time zone)  
 
 ### Tags
 * **latest**: same as `release`.
