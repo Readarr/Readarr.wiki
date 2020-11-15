@@ -28,4 +28,4 @@ Docker Compose
 * **latest**: same as `release`.
 * **release**: not yet available.
 * **testing**: not yet available.
-* **nightly*": nightly builds.
+* **nightly**: nightly builds.
