@@ -25,6 +25,7 @@ Docker Compose
           - TZ=America/New_York(Or your time zone)  
 
 ### Tags
-* **latest**: Same as `stable`.
-* **stable**: Stable version (not yet available).
-* **unstable**: Unstable version.
+* **latest**: same as `release`.
+* **release**: not yet available.
+* **testing**: not yet available.
+* **nightly*": nightly builds.
